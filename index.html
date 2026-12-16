@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Siam es un navegador de código abierto para Windows y Android, con una isla de actividades, acceso a tu IA y un inicio personalizable.">
+    <meta name="theme-color" content="#101019">
+    <link rel="icon" href="./assets/siam.png">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./demo.js" defer></script>
+    <title>Siam · Internet, a tu manera</title>
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Ir al contenido</a>
+    <header class="nav frame">
+      <a class="brand" href="./" aria-label="Siam, inicio"><img src="./assets/siam.png" alt="" width="38" height="38"><span>siam</span></a>
+      <nav aria-label="Navegación principal"><a href="#isla">La isla</a><a href="#descargas">Descargas</a></nav>
+      <a class="source" href="https://github.com/Dev-Squadpy/siam-navegador-official">Código fuente <span aria-hidden="true">↗</span></a>
+    </header>
+    <main id="contenido">
+      <section class="hero frame" aria-labelledby="hero-title">
+        <div class="intro">
+          <p class="version"><span aria-hidden="true"></span>Siam 0.22.0</p>
+          <h1 id="hero-title">Internet,<br><em>a tu manera.</em></h1>
+          <p class="lede">Una isla para tus actividades, un atajo a tu IA y un inicio que puedes hacer tuyo.</p>
+          <div class="actions"><a class="button primary" href="#descargas">Descargar Siam <span aria-hidden="true">↓</span></a><a class="button secondary" href="#isla">Explorar la isla</a></div>
+        </div>
+        <figure class="preview">
+          <img src="./assets/siam-preview.webp" alt="Siam en modo oscuro. La isla de actividades acompaña la barra de pestañas y los widgets aparecen en el inicio." fetchpriority="high">
+          <figcaption>Vista de Siam para Windows</figcaption>
+        </figure>
+      </section>
+      <section class="island-section frame" id="isla" aria-labelledby="island-title">
+        <div class="section-intro">
+          <p class="eyebrow">La isla de Siam</p>
+          <h2 id="island-title">Lo que está pasando, a un toque.</h2>
+          <p>Cambia de actividad para probar cómo se adapta la isla mientras navegas.</p>
+          <div class="choices" aria-label="Actividad de ejemplo">
+            <button type="button" data-activity="media" aria-pressed="true">Música</button>
+            <button type="button" data-activity="download" aria-pressed="false">Descargas</button>
+            <button type="button" data-activity="assistant" aria-pressed="false">IA</button>
+          </div>
+        </div>
+        <div class="stage" data-kind="media">
+          <div class="capsule">
+            <span class="activity-icon" aria-hidden="true">♫</span>
+            <div class="details" aria-live="polite"><strong>Reproduciendo</strong><span>Audio de una pestaña</span></div>
+            <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <p>Demo interactiva · Datos de ejemplo</p>
+        </div>
+      </section>
+      <section class="features frame" aria-label="Funciones de Siam">
+        <article><span class="feature-icon purple" aria-hidden="true">✦</span><h3>Tu inicio, a tu gusto</h3><p>Edita u oculta accesos rápidos. Elige colores, bordes y widgets para tu espacio.</p></article>
+        <article><span class="feature-icon mint" aria-hidden="true">↗</span><h3>Tu IA, a un toque</h3><p>Abre ChatGPT, Gemini u otro asistente desde la isla sin adjuntar la página que estás viendo.</p></article>
+        <article><span class="feature-icon peach" aria-hidden="true">◇</span><h3>Controles de privacidad</h3><p>Las actividades quedan ocultas en las sesiones privadas. La personalización se guarda en tu perfil local.</p></article>
+      </section>
+      <section class="downloads frame" id="descargas" aria-labelledby="download-title">
+        <div><p class="eyebrow">Siam 0.22.0</p><h2 id="download-title">Llévate Siam.</h2><p>Windows x64 o Android 10 en adelante.</p></div>
+        <div class="downloads-list">
+          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.22.0/Siam-0.22.0-win-x64.zip"><span><strong>Windows</strong><small>ZIP portable · x64</small></span><span aria-hidden="true">↓</span></a>
+          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.22.0/Siam-0.22.0-android.apk"><span><strong>Android</strong><small>APK firmado · Android 10+</small></span><span aria-hidden="true">↓</span></a>
+          <a class="release-link" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.22.0">Notas de versión y SHA-256 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="frame footer">
+      <span>Siam · Código abierto bajo licencia MIT</span>
+      <a href="https://github.com/Dev-Squadpy/siam-navegador-official">Ver proyecto en GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
