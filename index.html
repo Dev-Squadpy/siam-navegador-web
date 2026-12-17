@@ -20,15 +20,15 @@
     <main id="contenido">
       <section class="hero frame" aria-labelledby="hero-title">
         <div class="intro">
-          <p class="version"><span aria-hidden="true"></span>Siam 0.22.0</p>
+          <p class="version"><span aria-hidden="true"></span>Siam 0.24.0</p>
           <h1 id="hero-title">Internet,<br><em>a tu manera.</em></h1>
-          <p class="lede">Una isla para tus actividades, un atajo a tu IA y un inicio que puedes hacer tuyo.</p>
+          <p class="lede">Tu música, tus notas y 71 herramientas en una isla que puedes mover. Personaliza Siam para Windows y Android con tus imágenes y GIF.</p>
           <div class="actions"><a class="button primary" href="#descargas">Descargar Siam <span aria-hidden="true">↓</span></a><a class="button secondary" href="#isla">Explorar la isla</a></div>
         </div>
-        <figure class="preview">
-          <img src="./assets/siam-preview.webp" alt="Siam en modo oscuro. La isla de actividades acompaña la barra de pestañas y los widgets aparecen en el inicio." fetchpriority="high">
-          <figcaption>Vista de Siam para Windows</figcaption>
-        </figure>
+        <figure class="preview live"><div class="vista"><button class="mini" aria-expanded="false">✦ <b>Mi día</b><time></time> ⌄</button>
+<div class="mini-body" hidden><strong>Enfoque</strong> <output>25:00</output><br><button id="start">Iniciar</button><button id="zero">Reiniciar</button><label>Nota rápida<input maxlength="90" placeholder="Escribe una idea…"></label></div>
+<div class="mark"><img src="./assets/siam.png" alt="">siam</div></div>
+<figcaption><button id="move">Mover al lateral ↗</button> Toca Mi día para probar</figcaption></figure>
       </section>
       <section class="island-section frame" id="isla" aria-labelledby="island-title">
         <div class="section-intro">
@@ -38,6 +38,7 @@
           <div class="choices" aria-label="Actividad de ejemplo">
             <button type="button" data-activity="media" aria-pressed="true">Música</button>
             <button type="button" data-activity="download" aria-pressed="false">Descargas</button>
+            <button type="button" data-activity="focus" aria-pressed="false">Enfoque</button>
             <button type="button" data-activity="assistant" aria-pressed="false">IA</button>
           </div>
         </div>
@@ -47,20 +48,29 @@
             <div class="details" aria-live="polite"><strong>Reproduciendo</strong><span>Audio de una pestaña</span></div>
             <span class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           </div>
+          <div class="skins" role="group" aria-label="Acabado de ejemplo">
+            <button data-skin="ink" aria-pressed="true">Tinta</button>
+            <button data-skin="aurora" aria-pressed="false">Aurora</button>
+            <button data-skin="paper" aria-pressed="false">Marfil</button>
+          </div>
           <p>Demo interactiva · Datos de ejemplo</p>
         </div>
       </section>
-      <section class="features frame" aria-label="Funciones de Siam">
+      <figure class="frame preview photo">
+          <img src="./assets/siam-preview.webp" alt="Siam en modo oscuro. La isla de actividades acompaña la barra de pestañas y los widgets aparecen en el inicio." fetchpriority="high">
+          <figcaption>Vista de Siam para Windows</figcaption>
+        </figure><section class="features frame" aria-label="Funciones de Siam">
         <article><span class="feature-icon purple" aria-hidden="true">✦</span><h3>Tu inicio, a tu gusto</h3><p>Edita u oculta accesos rápidos. Elige colores, bordes y widgets para tu espacio.</p></article>
         <article><span class="feature-icon mint" aria-hidden="true">↗</span><h3>Tu IA, a un toque</h3><p>Abre ChatGPT, Gemini u otro asistente desde la isla sin adjuntar la página que estás viendo.</p></article>
         <article><span class="feature-icon peach" aria-hidden="true">◇</span><h3>Controles de privacidad</h3><p>Las actividades quedan ocultas en las sesiones privadas. La personalización se guarda en tu perfil local.</p></article>
       </section>
       <section class="downloads frame" id="descargas" aria-labelledby="download-title">
-        <div><p class="eyebrow">Siam 0.22.0</p><h2 id="download-title">Llévate Siam.</h2><p>Windows x64 o Android 10 en adelante.</p></div>
+        <div><p class="eyebrow">Siam 0.24.0</p><h2 id="download-title">Llévate Siam.</h2><p>Windows x64 o Android 10 en adelante.</p></div>
         <div class="downloads-list">
-          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.22.0/Siam-0.22.0-win-x64.zip"><span><strong>Windows</strong><small>ZIP portable · x64</small></span><span aria-hidden="true">↓</span></a>
-          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.22.0/Siam-0.22.0-android.apk"><span><strong>Android</strong><small>APK firmado · Android 10+</small></span><span aria-hidden="true">↓</span></a>
-          <a class="release-link" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.22.0">Notas de versión y SHA-256 <span aria-hidden="true">↗</span></a>
+          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.24.0/Siam-0.24.0-win-x64.zip"><span><strong>Windows</strong><small>ZIP portable · x64</small></span><span aria-hidden="true">↓</span></a>
+          <a class="download" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.24.0/Siam-0.24.0-android.apk"><span><strong>Android</strong><small>APK firmado · Android 10+</small></span><span aria-hidden="true">↓</span></a>
+          <a class="release-link" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.24.0/Siam-0.24.0-source.zip">Código fuente ZIP ↓</a>
+          <a class="release-link" href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.24.0">Notas de versión y SHA-256 <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
