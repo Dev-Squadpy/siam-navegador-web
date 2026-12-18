@@ -61,3 +61,10 @@ function updateClocks(){
  summary.textContent=[["Madrid","Europe/Madrid"],["Tokio","Asia/Tokyo"]].map(([name,timeZone])=>name+" "+now.toLocaleTimeString("es",{hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone})).join(" · ");
 }
 setInterval(updateClocks,1000);
+
+const shape = one("#shape");
+shape.onclick = () => {
+  const edge = one(".live").classList.toggle("edge");
+  shape.setAttribute("aria-pressed",String(edge));
+  shape.textContent = edge ? "Probar isla" : "Probar notch";
+};

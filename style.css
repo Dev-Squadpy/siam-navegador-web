@@ -130,3 +130,9 @@ body{background:radial-gradient(ellipse at 76% 12%,#32204f77,transparent 37%),#1
 @media(prefers-reduced-motion:no-preference){.reveal{opacity:0;transform:translateY(40px);transition:opacity .75s,transform .85s cubic-bezier(.2,.8,.2,1)}.reveal.visible{opacity:1;transform:none}.mini-body:not([hidden]){animation:unfold .32s ease-out}@keyframes unfold{from{opacity:0;translate:0 -12px}}}
 @media(max-width:580px){.vista{aspect-ratio:auto}.live figcaption{font-size:11px}.hero{padding-top:2rem}}
 @media(prefers-reduced-motion:reduce){.mini{transition:none}}
+
+#shape{background:#e5ddff;color:#241940;border-radius:24px;padding:9px 13px}
+.live.edge .mini{top:0;border-radius:0 0 24px 24px}
+.live.edge.rail .mini[aria-expanded=false]{left:calc(100% - 25px);top:24%;border-radius:24px 0 0 24px}
+.live.edge .mini-body{top:44px;border-radius:0 0 24px 24px}
+.live.edge .mini[aria-expanded=true]{border-radius:0;box-shadow:none}
