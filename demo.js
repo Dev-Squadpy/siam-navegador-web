@@ -1,4 +1,5 @@
 const activities = {
+  clock: { icon: "◷", title: "Relojes del mundo", summary: "" },
   focus: { icon: "◷", title: "Concentración", summary: "12:45 restantes" },
   media: { icon: "♫", title: "Reproduciendo", summary: "Audio de una pestaña" },
   download: { icon: "↓", title: "Guardando archivo", summary: "75 % de la descarga de ejemplo" },
@@ -19,6 +20,7 @@ for (const button of buttons) {
     icon.textContent = current.icon;
     title.textContent = current.title;
     summary.textContent = current.summary;
+    updateClocks();
     for (const choice of buttons) {
       choice.setAttribute("aria-pressed", String(choice === button));
     }
@@ -52,3 +54,10 @@ if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserve
  document.querySelectorAll(".island-section,.photo,.features article,.downloads").forEach(el=>{el.classList.add("reveal");io.observe(el)});
  addEventListener("scroll",()=>one(".live").style.setProperty("--tilt",Math.min(8,scrollY/65)+"deg"),{passive:true})
 }
+
+function updateClocks(){
+ if(stage.dataset.kind!=="clock")return;
+ const now=new Date();
+ summary.textContent=[["Madrid","Europe/Madrid"],["Tokio","Asia/Tokyo"]].map(([name,timeZone])=>name+" "+now.toLocaleTimeString("es",{hour:"2-digit",minute:"2-digit",second:"2-digit",timeZone})).join(" · ");
+}
+setInterval(updateClocks,1000);
