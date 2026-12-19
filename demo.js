@@ -68,3 +68,12 @@ shape.onclick = () => {
   shape.setAttribute("aria-pressed",String(edge));
   shape.textContent = edge ? "Probar isla" : "Probar notch";
 };
+
+document.querySelectorAll("[data-screen]").forEach(button=>button.onclick=()=>{
+const weather=button.dataset.screen==="clima",image=document.getElementById("product");
+document.querySelectorAll("[data-screen]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+image.src="./assets/"+button.dataset.screen+".png";
+image.alt=weather?"Pronóstico por horas sobre un paisaje de tormenta":"Agenda semanal con bloques de colores y tareas";
+document.getElementById("productText").textContent=weather?"Temperatura, lluvia y cinco días de pronóstico. Datos de ejemplo de la interfaz de Open-Meteo.":"Día, semana o mes. Planifica por horas y marca tus tareas. Datos de ejemplo.";
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)image.animate([{opacity:.4,transform:"scale(.98)"},{opacity:1,transform:"none"}],{duration:310});
+});
