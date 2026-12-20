@@ -1,9 +1,15 @@
-# Web de Siam
+# Siam · Sitio oficial
 
-Presentación independiente de Siam con una demostración local de la isla y enlaces a las descargas públicas. El [código del navegador](https://github.com/Dev-Squadpy/siam-navegador-official) vive en su propio repositorio.
+[Visitar la web](https://dev-squadpy.github.io/siam-navegador-web/) · [Repositorio del navegador](https://github.com/Dev-Squadpy/siam-navegador-official)
 
-Abre `index.html` para ver la web. Usa HTML, CSS y JavaScript sin dependencias. La demo usa datos de ejemplo y la página carga sus recursos desde la propia carpeta.
+La portada de Siam 0.28.0 incluye una demostración interactiva de la isla, tres aspectos del navegador y modos claro y oscuro. El temporizador y las actividades de la demostración son ilustrativos.
 
-Para publicar en GitHub Pages, selecciona **Deploy from a branch**, la rama `main` y la carpeta `/` en **Settings → Pages**. Los recursos usan rutas relativas para que funcionen bajo la URL del repositorio.
+## Vista previa
 
-La marca y la captura provienen de Siam. La licencia MIT y su atribución se conservan en [LICENSE](LICENSE).
+Abre index.html en Chrome o ejecuta `python -m http.server 8080` desde la raíz. El sitio es estático y se publica desde la rama main en GitHub Pages.
+
+## Descargas
+
+[Windows x64 · ZIP](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-windows.zip) · [Android Beta · APK](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-android.apk) · [Código fuente](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-source.zip) · [SHA-256](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/SHA256SUMS.txt)
+
+Android Beta se instala por separado. El ZIP de Windows es portable y no tiene firma de editor. Comprueba las sumas SHA-256 de los archivos al cambiar de versión.
