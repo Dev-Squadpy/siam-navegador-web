@@ -1110,6 +1110,63 @@
       .hero h1 em {
         letter-spacing: -0.039em;
       }
+
+      .ws-options {
+        display: flex;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin: 24px 0 16px;
+      }
+      .ws-options button {
+        font: inherit;
+        border-radius: 32px;
+        background: var(--surface);
+        color: inherit;
+        border: 1px solid var(--line);
+        padding: 9px 18px;
+        cursor: pointer;
+      }
+      .ws-options [aria-pressed="true"] {
+        background: var(--text);
+        color: var(--bg);
+      }
+      .ws-preview {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 242px), 1fr));
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+      .ws-preview article {
+        padding: 26px;
+        display: grid;
+        gap: 18px;
+        border-radius: 26px;
+        color: #171620;
+        background: #d4caff;
+      }
+      .ws-preview article:nth-child(2) {
+        color: white;
+        background: #191920;
+      }
+      .ws-preview article:last-child {
+        background: #cdf6d5;
+      }
+      .ws-preview strong {
+        font-size: clamp(26px, 3vw, 42px);
+        letter-spacing: -0.045em;
+        font-variant-numeric: tabular-nums;
+      }
+      .ws-preview small {
+        font-size: 14px;
+      }
+      .ws-preview progress {
+        width: 100%;
+        height: 6px;
+        accent-color: currentColor;
+      }
+      #studio > small {
+        color: var(--muted);
+      }
     </style>
   </head>
   <body>
@@ -1241,8 +1298,8 @@
             ><svg width="15" height="15"><use href="#android" /></svg
             ><b>Android</b><span>·</span
             ><a
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.28.0"
-              >v0.28.0 alfa</a
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.29.0"
+              >v0.29.0 alfa</a
             >
           </div>
           <div class="stage">
@@ -1394,10 +1451,32 @@
           </article>
         </div>
       </section>
+      <section class="wrap section" id="studio" style="padding-top: 0">
+        <span class="eyebrow">02 / Widget Studio</span>
+        <h2>Tu espacio, a tu ritmo.</h2>
+        <p class="intro">
+          Combina 54 tarjetas en tu nueva pestaña. Empieza con una de las seis
+          colecciones y ajusta el tamaño y el orden en Personalizar → Widgets.
+        </p>
+        <div
+          class="ws-options"
+          role="group"
+          aria-label="Vista previa de colecciones"
+        >
+          <button aria-pressed="true">Zen</button
+          ><button aria-pressed="false">Developer</button
+          ><button aria-pressed="false">Pixel</button>
+        </div>
+        <div class="ws-preview" aria-live="polite"></div>
+        <small
+          >Vista previa con datos de ejemplo · Algunas tarjetas requieren
+          Windows.</small
+        >
+      </section>
       <section class="wrap section" id="comunidad" style="padding-top: 0">
         <div class="community">
           <div>
-            <span class="eyebrow">02 / Open source</span>
+            <span class="eyebrow">03 / Open source</span>
             <h2>La web es de todos.</h2>
             <p>
               Siam es un proyecto independiente bajo licencia MIT. Puedes
@@ -1433,9 +1512,9 @@
         </div>
       </section>
       <section class="section wrap downloads" id="descargas">
-        <span class="eyebrow">03 / Descargas</span>
+        <span class="eyebrow">04 / Descargas</span>
         <h2>Empieza a explorar.</h2>
-        <p class="intro">Siam 0.28.0 · Descarga directa sin cuenta.</p>
+        <p class="intro">Siam 0.29.0 · Descarga directa sin cuenta.</p>
         <div class="download-grid">
           <article class="download-card">
             <svg><use href="#windows" /></svg>
@@ -1443,33 +1522,30 @@
             <p>x64 · ZIP portable · Extrae y ejecuta Siam.exe.</p>
             <a
               class="btn primary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-windows.zip"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-windows.zip"
               >Descargar ZIP ↓</a
             >
           </article>
           <article class="download-card">
             <svg><use href="#android" /></svg>
             <h3>Android</h3>
-            <p>
-              Android 10 o superior · Beta firmada. Se instala junto a la
-              versión anterior.
-            </p>
+            <p>Android 10 o superior · Beta firmada.</p>
             <a
               class="btn secondary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-android.apk"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-android.apk"
               >Descargar APK ↓</a
             >
           </article>
         </div>
         <div class="mirrors">
           <a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/Siam-0.28.0-source.zip"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-source.zip"
             >Código fuente ↓</a
           ><a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.28.0/SHA256SUMS.txt"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/SHA256SUMS.txt"
             >Sumas SHA-256</a
           ><a
-            href="https://www.dropbox.com/scl/fo/ysm2zddrmqe46b8x61wcc/APg59Me01cN9h1p1IMHFffM?rlkey=tftnvkwk6yz1xsk7o9arvmwme&amp;dl=0"
+            href="https://www.dropbox.com/scl/fo/p0994sivxvquctg0tr18v/AEYbPMwGQSvBIOW8oh8mxRg?rlkey=wd7gplcu0ywvbykwv4f29sxjy&amp;dl=0"
             >Dropbox ↗</a
           >
         </div>
@@ -1497,6 +1573,57 @@
         </div>
       </div>
     </footer>
+    <script>
+      {
+        const samples = [
+          [
+            ["Enfoque", "18:25", "Primera sesión de 25 min", 26],
+            ["Sonido ambiental", "Lluvia", "Volumen al 45 %", 45],
+            ["Hábitos", "3 de 4", "Un hábito pendiente", 75],
+          ],
+          [
+            ["Tiempo de proyecto", "01:32:00", "Objetivo de 2 horas", 77],
+            ["Color y contraste", "#B9FF74", "Sobre negro · AAA", 88],
+            ["Fragmentos de código", "12", "8 de JavaScript", 67],
+          ],
+          [
+            ["Memoria", "6 pares", "Quedan 2 por encontrar", 75],
+            ["Molly", "Descanso", "Energía al 80 %", 80],
+            ["Galería y GIF", "04 / 12", "Álbum de esta sesión", 33],
+          ],
+        ];
+        const choices = document.querySelectorAll(".ws-options button");
+        function preview(index) {
+          choices.forEach((b, i) =>
+            b.setAttribute("aria-pressed", String(i === index)),
+          );
+          document.querySelector(".ws-preview").replaceChildren(
+            ...samples[index].map(([title, value, detail, n]) => {
+              const card = document.createElement("article");
+              for (const [tag, text] of [
+                ["span", title],
+                ["strong", value],
+                ["small", detail],
+              ]) {
+                const el = document.createElement(tag);
+                el.textContent = text;
+                card.append(el);
+              }
+              const bar = document.createElement("progress");
+              bar.max = 100;
+              bar.value = n;
+              bar.setAttribute("aria-label", title);
+              card.append(bar);
+              return card;
+            }),
+          );
+        }
+        choices.forEach((b, i) =>
+          b.addEventListener("click", () => preview(i)),
+        );
+        preview(0);
+      }
+    </script>
     <script>
       const root = document.documentElement;
       let theme = "dark";
