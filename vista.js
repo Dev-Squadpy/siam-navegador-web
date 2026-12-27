@@ -1,0 +1,82 @@
+const el = (id) => document.getElementById(id);
+const pocket = document.querySelector(".pod");
+function fold(value) {
+  pocket.classList.toggle("fold", value);
+  el("slides").inert = value;
+  el("shrink").setAttribute("aria-expanded", String(!value));
+}
+el("shrink").onclick = () => fold(!pocket.classList.contains("fold"));
+const choices31 = document.querySelectorAll(".picks button");
+choices31.forEach(
+  (item, i) =>
+    (item.onclick = () => {
+      fold(false);
+      pocket.dataset.page = i;
+      choices31.forEach((b) =>
+        b.setAttribute("aria-pressed", String(item === b)),
+      );
+      document
+        .querySelectorAll(".scene")
+        .forEach((s, n) => (s.hidden = n !== i));
+    }),
+);
+const checks = document.querySelector(".checks");
+checks.onchange = () =>
+  (el("done").textContent = checks.querySelectorAll(":checked").length + "/3");
+let left31 = 1500,
+  until31 = 0,
+  alarm31;
+function clock31() {
+  clearTimeout(alarm31);
+  const now = new Date();
+  el("hour").textContent = now.toLocaleTimeString("es", {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+  el("month").textContent = now.toLocaleDateString("es", { month: "long" });
+  el("day").textContent = now.getDate();
+  if (until31) left31 = Math.max(0, Math.ceil((until31 - Date.now()) / 1000));
+  if (!left31) until31 = 0;
+  el("count").textContent = [Math.floor(left31 / 60), left31 % 60]
+    .map((n) => String(n).padStart(2, "0"))
+    .join(":");
+  el("arc").style.strokeDashoffset = 100 - left31 / 15;
+  el("startTimer").textContent = until31
+    ? "Pausar"
+    : left31 === 1500 || !left31
+      ? "Iniciar"
+      : "Seguir";
+  if (!document.hidden)
+    alarm31 = setTimeout(clock31, until31 ? 500 : 60000 - (Date.now() % 60000));
+}
+el("startTimer").onclick = () => {
+  until31 = until31 ? 0 : Date.now() + (left31 || 1500) * 1000;
+  clock31();
+};
+el("resetTimer").onclick = () => {
+  until31 = 0;
+  left31 = 1500;
+  clock31();
+};
+document.addEventListener("visibilitychange", clock31);
+clock31();
+const motion31 = matchMedia("(prefers-reduced-motion: no-preference)");
+document
+  .querySelectorAll(".swatch,.ws-options button,.island")
+  .forEach((button) =>
+    button.addEventListener("click", () => {
+      const region = button.matches(".swatch")
+        ? document.querySelector(".browserbody")
+        : button.matches(".island")
+          ? button
+          : document.querySelector(".ws-preview");
+      if (region && motion31.matches)
+        region.animate(
+          [
+            { opacity: 0.35, scale: ".97" },
+            { opacity: 1, scale: "1" },
+          ],
+          { duration: 380, easing: "ease-out" },
+        );
+    }),
+  );

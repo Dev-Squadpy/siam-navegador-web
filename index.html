@@ -1168,6 +1168,8 @@
         color: var(--muted);
       }
     </style>
+    <link rel="stylesheet" href="./vista.css" />
+    <script defer src="./vista.js"></script>
   </head>
   <body>
     <svg
@@ -1234,7 +1236,7 @@
             ></a
           >
           <div class="navlinks">
-            <a href="#funciones">Explorar</a
+            <a href="#studio">Widgets</a> <a href="#funciones">Explorar</a
             ><a href="#comunidad">Código abierto</a
             ><a
               href="https://github.com/Dev-Squadpy/siam-navegador-official/releases"
@@ -1271,37 +1273,92 @@
       </div>
     </header>
     <main id="main">
-      <section class="hero" id="inicio">
+      <section id="inicio" class="vista">
+        <div class="horizon"></div>
+        <div class="wrap panorama">
+          <div class="story">
+            <a
+              class="edition"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.31.0"
+              ><i></i> Siam 0.31.0 &nbsp; ↗</a
+            >
+            <h1>La web,<br /><em>a tu manera.</em></h1>
+            <p>
+              Un navegador de código abierto para Windows y Android. Elige tus
+              widgets y llévalos contigo al cerrar la ventana.
+            </p>
+            <div class="start">
+              <a href="#descargas">Descargar Siam <span>↓</span></a
+              ><a href="#probar">Ver el navegador <span>↘</span></a>
+            </div>
+          </div>
+          <div class="playground">
+            <div class="pod" data-page="0">
+              <button
+                id="shrink"
+                aria-label="Expandir o contraer la isla"
+                aria-expanded="true"
+                aria-controls="slides"
+              >
+                <span class="meter"></span><span id="hour"></span
+                ><span class="beat"><i></i><i></i><i></i><i></i><i></i></span>
+              </button>
+              <div id="slides">
+                <div class="scene">
+                  <div>
+                    <small>Concentración</small><strong id="count">25:00</strong
+                    ><button id="startTimer">Iniciar</button
+                    ><button
+                      id="resetTimer"
+                      aria-label="Reiniciar temporizador"
+                    >
+                      ↺
+                    </button>
+                  </div>
+                  <svg viewBox="0 0 110 110" aria-hidden="true">
+                    <circle cx="55" cy="55" r="48" />
+                    <circle id="arc" cx="55" cy="55" r="48" pathLength="100" />
+                    <path d="M39 55h32M55 39v32M44 44l22 22M44 66l22-22" />
+                  </svg>
+                </div>
+                <div class="scene" hidden>
+                  <div>
+                    <small>Mis tareas</small><strong id="done">1/3</strong>
+                  </div>
+                  <div class="checks">
+                    <label
+                      ><input checked type="checkbox" />Leer un artículo</label
+                    ><label><input type="checkbox" />Editar fotos</label
+                    ><label><input type="checkbox" />Salir a caminar</label>
+                  </div>
+                </div>
+                <div class="scene" hidden>
+                  <div>
+                    <small id="month"></small><strong id="day"></strong>
+                  </div>
+                  <div class="meeting">
+                    <small>15:30 – 16:00</small>Revisión de diseño
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="picks" aria-label="Probar widgets" role="group">
+              <button aria-pressed="true">Enfoque</button
+              ><button aria-pressed="false">Tareas</button
+              ><button aria-pressed="false">Agenda</button>
+            </div>
+            <small>Demo interactiva · Toca la hora para contraer</small>
+          </div>
+        </div>
+        <a class="down" href="#probar" aria-label="Explorar el navegador">↓</a>
+      </section>
+      <section class="hero" id="probar">
         <div class="wrap">
-          <div class="eyebrow">
-            <span class="dot"></span> Independiente · Open source · Alfa
-          </div>
-          <h1>La web,<br /><em>a tu manera.</em></h1>
-          <p class="lead">
-            Un navegador abierto para Windows y Android. Personaliza cada
-            pestaña y lleva tu música, tus notas y tu agenda en una pequeña
-            isla.
+          <span class="eyebrow">Siam Home</span>
+          <h2>Un inicio muy tuyo.</h2>
+          <p class="intro">
+            Prueba los tres temas y pulsa la isla para cambiar de actividad.
           </p>
-          <div class="hero-buttons">
-            <a class="btn primary" href="#descargas"
-              >Descargar Siam <span aria-hidden="true">↓</span></a
-            ><a
-              class="btn secondary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official"
-              ><svg width="19" height="19"><use href="#github" /></svg> Ver
-              código fuente</a
-            >
-          </div>
-          <div class="platforms">
-            <svg width="14" height="14"><use href="#windows" /></svg
-            ><b>Windows</b
-            ><svg width="15" height="15"><use href="#android" /></svg
-            ><b>Android</b><span>·</span
-            ><a
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.29.0"
-              >v0.29.0 alfa</a
-            >
-          </div>
           <div class="stage">
             <div class="browser" id="browser" data-style="ink">
               <div class="chrome">
@@ -1455,8 +1512,9 @@
         <span class="eyebrow">02 / Widget Studio</span>
         <h2>Tu espacio, a tu ritmo.</h2>
         <p class="intro">
-          Combina 54 tarjetas en tu nueva pestaña. Empieza con una de las seis
-          colecciones y ajusta el tamaño y el orden en Personalizar → Widgets.
+          Elige entre 65 widgets para tu inicio y tu isla. Empieza con una de
+          las seis colecciones y ajusta el tamaño y el orden en Personalizar →
+          Widgets.
         </p>
         <div
           class="ws-options"
@@ -1472,6 +1530,30 @@
           >Vista previa con datos de ejemplo · Algunas tarjetas requieren
           Windows.</small
         >
+      </section>
+      <section class="wrap lab section">
+        <div>
+          <span class="eyebrow">Agent Lab</span>
+          <h2>De una idea<br />a tu tablero.</h2>
+          <p class="intro">
+            Pide a tu modelo local de Ollama que calcule, analice un texto o
+            prepare un tablero. Revisa el resultado en Creator antes de
+            aplicarlo.
+          </p>
+          <a
+            class="btn secondary"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/blob/v0.31.0/docs/RELEASE-0.31.md"
+            >Cómo funciona ↗</a
+          >
+        </div>
+        <div class="lab-demo">
+          <small>Ejemplo de conversación</small>
+          <p>Prepara un tablero para mis sesiones de estudio.</p>
+          <div>
+            <span>✦ &nbsp; Siam Creator</span><b>Enfoque · Tareas · Agenda</b
+            ><small>Listo para revisar</small>
+          </div>
+        </div>
       </section>
       <section class="wrap section" id="comunidad" style="padding-top: 0">
         <div class="community">
@@ -1514,7 +1596,7 @@
       <section class="section wrap downloads" id="descargas">
         <span class="eyebrow">04 / Descargas</span>
         <h2>Empieza a explorar.</h2>
-        <p class="intro">Siam 0.29.0 · Descarga directa sin cuenta.</p>
+        <p class="intro">Siam 0.31.0 · Descarga directa sin cuenta.</p>
         <div class="download-grid">
           <article class="download-card">
             <svg><use href="#windows" /></svg>
@@ -1522,7 +1604,7 @@
             <p>x64 · ZIP portable · Extrae y ejecuta Siam.exe.</p>
             <a
               class="btn primary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-windows.zip"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.31.0/Siam-0.31.0-windows.zip"
               >Descargar ZIP ↓</a
             >
           </article>
@@ -1532,17 +1614,17 @@
             <p>Android 10 o superior · Beta firmada.</p>
             <a
               class="btn secondary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-android.apk"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.31.0/Siam-0.31.0-android.apk"
               >Descargar APK ↓</a
             >
           </article>
         </div>
         <div class="mirrors">
           <a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-source.zip"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.31.0/Siam-0.31.0-source.zip"
             >Código fuente ↓</a
           ><a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/SHA256SUMS.txt"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.31.0/SHA256SUMS.txt"
             >Sumas SHA-256</a
           ><a
             href="https://www.dropbox.com/scl/fo/p0994sivxvquctg0tr18v/AEYbPMwGQSvBIOW8oh8mxRg?rlkey=wd7gplcu0ywvbykwv4f29sxjy&amp;dl=0"
@@ -1550,8 +1632,8 @@
           >
         </div>
         <p class="caution">
-          Versión alfa. El ZIP de Windows no tiene firma de editor. Android Beta
-          usa una firma independiente.
+          Versión de prueba. El ZIP de Windows no tiene firma de editor. Android
+          Beta usa una firma independiente.
         </p>
       </section>
     </main>
