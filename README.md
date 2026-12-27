@@ -2,7 +2,7 @@
 
 [Visitar la web](https://dev-squadpy.github.io/siam-navegador-web/) · [Repositorio del navegador](https://github.com/Dev-Squadpy/siam-navegador-official)
 
-La portada de Siam 0.31.0 incluye una selección de Widget Studio, una demostración interactiva de la isla, tres aspectos del navegador y modos claro y oscuro. La portada incluye un temporizador funcional y tareas de ejemplo en memoria. La agenda y la conversación de Agent Lab son ilustrativas. Las transiciones respetan el movimiento reducido.
+Las seis capturas se tomaron en el portable de Siam 0.31.0 para Windows con un perfil de prueba. La portada y la galería permiten ampliarlas. La demo de la isla es independiente y utiliza datos de ejemplo en memoria. Las transiciones respetan el movimiento reducido.
 
 ## Vista previa
 

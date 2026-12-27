@@ -1292,153 +1292,93 @@
               ><a href="#probar">Ver el navegador <span>↘</span></a>
             </div>
           </div>
-          <div class="playground">
-            <div class="pod" data-page="0">
-              <button
-                id="shrink"
-                aria-description="Expandir o contraer la isla"
-                aria-expanded="true"
-                aria-controls="slides"
-              >
-                <span class="meter"></span><span id="hour"></span
-                ><span class="beat"><i></i><i></i><i></i><i></i><i></i></span>
-              </button>
-              <div id="slides">
-                <div class="scene">
-                  <div>
-                    <small>Concentración</small><strong id="count">25:00</strong
-                    ><button id="startTimer">Iniciar</button
-                    ><button
-                      id="resetTimer"
-                      aria-label="Reiniciar temporizador"
-                    >
-                      ↺
-                    </button>
-                  </div>
-                  <svg viewBox="0 0 110 110" aria-hidden="true">
-                    <circle cx="55" cy="55" r="48" />
-                    <circle id="arc" cx="55" cy="55" r="48" pathLength="100" />
-                    <path d="M39 55h32M55 39v32M44 44l22 22M44 66l22-22" />
-                  </svg>
-                </div>
-                <div class="scene" hidden>
-                  <div>
-                    <small>Mis tareas</small><strong id="done">1/3</strong>
-                  </div>
-                  <div class="checks">
-                    <label
-                      ><input checked type="checkbox" />Leer un artículo</label
-                    ><label><input type="checkbox" />Editar fotos</label
-                    ><label><input type="checkbox" />Salir a caminar</label>
-                  </div>
-                </div>
-                <div class="scene" hidden>
-                  <div>
-                    <small id="month"></small><strong id="day"></strong>
-                  </div>
-                  <div class="meeting">
-                    <small>15:30 – 16:00</small>Revisión de diseño
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="picks" aria-label="Probar widgets" role="group">
-              <button aria-pressed="true">Enfoque</button
-              ><button aria-pressed="false">Tareas</button
-              ><button aria-pressed="false">Agenda</button>
-            </div>
-            <small>Demo interactiva · Toca la hora para contraer</small>
+          <div class="first-shot">
+            <button
+              type="button"
+              class="real"
+              aria-label="Ampliar Inicio de Siam en Windows"
+            >
+              <img
+                fetchpriority="high"
+                src="./assets/inicio31.png"
+                alt="Inicio de Siam en Windows"
+              /><span aria-hidden="true">⤢</span></button
+            ><small>Siam 0.31.0 · Windows</small>
           </div>
         </div>
         <a class="down" href="#probar" aria-label="Explorar el navegador">↓</a>
       </section>
-      <section class="hero" id="probar">
-        <div class="wrap">
-          <span class="eyebrow">Siam Home</span>
-          <h2>Un inicio muy tuyo.</h2>
-          <p class="intro">
-            Prueba los tres temas y pulsa la isla para cambiar de actividad.
-          </p>
-          <div class="stage">
-            <div class="browser" id="browser" data-style="ink">
-              <div class="chrome">
-                <div class="tabs">
-                  <div class="lights"><i></i><i></i><i></i></div>
-                  <div class="tab">
-                    <span><b>◈</b> &nbsp; Nueva pestaña</span><span>×</span>
-                  </div>
-                  <div class="tab inactive">◉ &nbsp; Explorar</div>
-                  <span>+</span>
-                </div>
-                <div class="urlrow">
-                  <span>‹</span><span>›</span><span>⟳</span>
-                  <div class="url">⌕ &nbsp; Buscar o introducir URL</div>
-                  <span>☆</span><span>⋯</span>
-                </div>
-              </div>
-              <div class="browserbody">
-                <div class="side" aria-hidden="true">
-                  <span>⌂</span><span>▦</span><span>☆</span><span>◷</span
-                  ><span>▤</span><span>⚙</span>
-                </div>
-                <div class="space">
-                  <button
-                    class="island"
-                    aria-description="Cambiar actividad de ejemplo"
-                  >
-                    <span>◈ &nbsp; Siam</span
-                    ><span class="pulse"><i></i><i></i><i></i></span
-                    ><span id="sample" aria-live="polite">Enfoque · 24:08</span>
-                  </button>
-                  <div class="hello">Tu espacio.</div>
-                  <div class="sub">UN NUEVO COMIENZO</div>
-                  <div class="searchbox">⌕ &nbsp; ¿Qué vamos a explorar?</div>
-                  <div class="quick">
-                    <div><i>◉</i>Explorar</div>
-                    <div><i>▷</i>YouTube</div>
-                    <div><i>⌘</i>GitHub</div>
-                    <div><i>▤</i>Notas</div>
-                    <div><i>＋</i>Añadir</div>
-                  </div>
-                </div>
-                <div class="widget">
-                  <span>◷ &nbsp; CONCENTRACIÓN</span><strong>24:08</strong>
-                  <div class="bar"></div>
-                  Tiempo de enfoque
-                  <hr />
-                  <span>▤ &nbsp; MI AGENDA</span>
-                  <p>Organiza tu día</p>
-                  <span>+ Nueva tarea</span>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="theme-picker">
-            Prueba el aspecto
-            <button
-              class="swatch"
-              data-style="ink"
-              aria-label="Tinta"
-              aria-pressed="true"
-            ></button
-            ><button
-              class="swatch"
-              data-style="aurora"
-              aria-label="Aurora"
-              aria-pressed="false"
-            ></button
-            ><button
-              class="swatch"
-              data-style="ivory"
-              aria-label="Marfil"
-              aria-pressed="false"
-            ></button>
-          </div>
-          <p class="demo-note">
-            Vista interactiva · Pulsa la isla para cambiar de actividad.
-          </p>
+      <section class="wrap section gallery" id="probar">
+        <span class="eyebrow">Siam para Windows · Capturas reales</span>
+        <h2>Así se ve Siam.</h2>
+        <div class="switcher" role="group" aria-label="Capturas del navegador">
+          <button aria-pressed="true">Inicio claro</button
+          ><button aria-pressed="false">Inicio oscuro</button
+          ><button aria-pressed="false">Widgets</button
+          ><button aria-pressed="false">Colección</button
+          ><button aria-pressed="false">Agent Lab</button>
+        </div>
+        <div class="shots">
+          <button
+            type="button"
+            class="real"
+            aria-label="Ampliar Inicio con tema claro"
+          >
+            <img
+              loading="lazy"
+              src="./assets/paper31.png"
+              alt="Inicio con tema claro"
+            /><span aria-hidden="true">⤢</span></button
+          ><button
+            hidden
+            type="button"
+            class="real"
+            aria-label="Ampliar Inicio oscuro con fondo personalizado"
+          >
+            <img
+              loading="lazy"
+              src="./assets/inicio31.png"
+              alt="Inicio oscuro con fondo personalizado"
+            /><span aria-hidden="true">⤢</span></button
+          ><button
+            hidden
+            type="button"
+            class="real"
+            aria-label="Ampliar Widgets del tablero de Siam"
+          >
+            <img
+              loading="lazy"
+              src="./assets/studio31.png"
+              alt="Widgets del tablero de Siam"
+            /><span aria-hidden="true">⤢</span></button
+          ><button
+            hidden
+            type="button"
+            class="real"
+            aria-label="Ampliar Colección de diseños en Studio"
+          >
+            <img
+              loading="lazy"
+              src="./assets/coleccion31.png"
+              alt="Colección de diseños en Studio"
+            /><span aria-hidden="true">⤢</span></button
+          ><button
+            hidden
+            type="button"
+            class="real"
+            aria-label="Ampliar Panel de Agent Lab"
+          >
+            <img
+              loading="lazy"
+              src="./assets/agent31.png"
+              alt="Panel de Agent Lab"
+            /><span aria-hidden="true">⤢</span>
+          </button>
         </div>
       </section>
+      <dialog id="zoom31">
+        <button aria-label="Cerrar captura">×</button><img alt="" />
+      </dialog>
       <div class="wrap strip">
         <span>⌘ <b>Licencia MIT</b></span
         ><span>◈ <b>Desarrollo abierto</b></span
@@ -1460,26 +1400,17 @@
               Combina 500 tipografías locales con fondos, fotos y GIF. Elige un
               estilo distinto para la isla, el buscador y las pestañas.
             </p>
-            <div class="palette" aria-hidden="true">
-              <div class="mini">
-                <div class="minihead"></div>
-                <b>Tinta</b>
-                <div class="minisearch"></div>
-                <div class="miniicons"><i></i><i></i><i></i></div>
-              </div>
-              <div class="mini">
-                <div class="minihead"></div>
-                <b>Aurora</b>
-                <div class="minisearch"></div>
-                <div class="miniicons"><i></i><i></i><i></i></div>
-              </div>
-              <div class="mini">
-                <div class="minihead"></div>
-                <b>Marfil</b>
-                <div class="minisearch"></div>
-                <div class="miniicons"><i></i><i></i><i></i></div>
-              </div>
-            </div>
+            <button
+              type="button"
+              class="real"
+              aria-label="Ampliar Colección de diseños en Studio"
+            >
+              <img
+                loading="lazy"
+                src="./assets/coleccion31.png"
+                alt="Colección de diseños en Studio"
+              /><span aria-hidden="true">⤢</span>
+            </button>
           </article>
           <article class="feature islands">
             <span class="num">02 — ISLAS Y NOTCH</span>
@@ -1488,12 +1419,17 @@
               Reconoce canciones, consulta letras y sigue tus descargas. Pulsa
               la isla para cambiar de actividad.
             </p>
-            <img
-              class="island-shot"
-              src="./assets/island.png"
-              loading="lazy"
-              alt="Isla de Siam con reconocimiento, voz, cálculo y conversión"
-            />
+            <button
+              type="button"
+              class="real"
+              aria-label="Ampliar Enfoque en la isla flotante de Windows"
+            >
+              <img
+                loading="lazy"
+                src="./assets/focus31.png"
+                alt="Enfoque en la isla flotante de Windows"
+              /><span aria-hidden="true">⤢</span>
+            </button>
           </article>
           <article class="feature tools">
             <span class="num">03 — PRODUCTIVIDAD</span>
@@ -1502,9 +1438,17 @@
               Transcribe notas de voz en tu equipo, extrae texto de imágenes y
               convierte archivos o unidades.
             </p>
-            <div class="tool-icons" aria-hidden="true">
-              <span>▤</span><span>▦</span><span>◷</span><span>✓</span>
-            </div>
+            <button
+              type="button"
+              class="real"
+              aria-label="Ampliar Panel de productividad de Siam"
+            >
+              <img
+                loading="lazy"
+                src="./assets/studio31.png"
+                alt="Panel de productividad de Siam"
+              /><span aria-hidden="true">⤢</span>
+            </button>
           </article>
         </div>
       </section>
@@ -1531,6 +1475,68 @@
           Windows.</small
         >
       </section>
+      <section class="wrap section live31">
+        <div>
+          <span class="eyebrow">Demo interactiva</span>
+          <h2>Prueba la isla.</h2>
+          <p class="intro">
+            Inicia un bloque de enfoque, marca una tarea o consulta la agenda de
+            ejemplo. Esta demostración se reinicia al recargar la página.
+          </p>
+        </div>
+        <div class="playground">
+          <div class="pod" data-page="0">
+            <button
+              id="shrink"
+              aria-description="Expandir o contraer la isla"
+              aria-expanded="true"
+              aria-controls="slides"
+            >
+              <span class="meter"></span><span id="hour"></span
+              ><span class="beat"><i></i><i></i><i></i><i></i><i></i></span>
+            </button>
+            <div id="slides">
+              <div class="scene">
+                <div>
+                  <small>Concentración</small><strong id="count">25:00</strong
+                  ><button id="startTimer">Iniciar</button
+                  ><button id="resetTimer" aria-label="Reiniciar temporizador">
+                    ↺
+                  </button>
+                </div>
+                <svg viewBox="0 0 110 110" aria-hidden="true">
+                  <circle cx="55" cy="55" r="48" />
+                  <circle id="arc" cx="55" cy="55" r="48" pathLength="100" />
+                  <path d="M39 55h32M55 39v32M44 44l22 22M44 66l22-22" />
+                </svg>
+              </div>
+              <div class="scene" hidden>
+                <div>
+                  <small>Mis tareas</small><strong id="done">1/3</strong>
+                </div>
+                <div class="checks">
+                  <label
+                    ><input checked type="checkbox" />Leer un artículo</label
+                  ><label><input type="checkbox" />Editar fotos</label
+                  ><label><input type="checkbox" />Salir a caminar</label>
+                </div>
+              </div>
+              <div class="scene" hidden>
+                <div><small id="month"></small><strong id="day"></strong></div>
+                <div class="meeting">
+                  <small>15:30 – 16:00</small>Revisión de diseño
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="picks" aria-label="Probar widgets" role="group">
+            <button aria-pressed="true">Enfoque</button
+            ><button aria-pressed="false">Tareas</button
+            ><button aria-pressed="false">Agenda</button>
+          </div>
+          <small>Demo interactiva · Toca la hora para contraer</small>
+        </div>
+      </section>
       <section class="wrap lab section">
         <div>
           <span class="eyebrow">Agent Lab</span>
@@ -1546,14 +1552,17 @@
             >Cómo funciona ↗</a
           >
         </div>
-        <div class="lab-demo">
-          <small>Ejemplo de conversación</small>
-          <p>Prepara un tablero para mis sesiones de estudio.</p>
-          <div>
-            <span>✦ &nbsp; Siam Creator</span><b>Enfoque · Tareas · Agenda</b
-            ><small>Listo para revisar</small>
-          </div>
-        </div>
+        <button
+          type="button"
+          class="real"
+          aria-label="Ampliar Agentes en Siam Studio"
+        >
+          <img
+            loading="lazy"
+            src="./assets/agent31.png"
+            alt="Agentes en Siam Studio"
+          /><span aria-hidden="true">⤢</span>
+        </button>
       </section>
       <section class="wrap section" id="comunidad" style="padding-top: 0">
         <div class="community">
@@ -1741,14 +1750,6 @@
       nav
         .querySelectorAll("a")
         .forEach((a) => a.addEventListener("click", closeMenu));
-      document.querySelectorAll(".swatch").forEach((b) =>
-        b.addEventListener("click", () => {
-          document.getElementById("browser").dataset.style = b.dataset.style;
-          document
-            .querySelectorAll(".swatch")
-            .forEach((s) => s.setAttribute("aria-pressed", String(s === b)));
-        }),
-      );
       document
         .getElementById("copy")
         .addEventListener("click", async function () {
@@ -1771,17 +1772,6 @@
           this.textContent = "Copiado";
           setTimeout(() => (this.textContent = "Copiar"), 1800);
         });
-      const activities = [
-        "Enfoque · 24:08",
-        "Descarga · 72 %",
-        "Agenda · 15:30",
-        "Música · 01:42",
-      ];
-      let index = 0;
-      document.querySelector(".island").onclick = () => {
-        index = (index + 1) % activities.length;
-        document.querySelector("#sample").textContent = activities[index];
-      };
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") closeMenu();
       });

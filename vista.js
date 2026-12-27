@@ -61,22 +61,44 @@ el("resetTimer").onclick = () => {
 document.addEventListener("visibilitychange", clock31);
 clock31();
 const motion31 = matchMedia("(prefers-reduced-motion: no-preference)");
-document
-  .querySelectorAll(".swatch,.ws-options button,.island")
-  .forEach((button) =>
-    button.addEventListener("click", () => {
-      const region = button.matches(".swatch")
-        ? document.querySelector(".browserbody")
-        : button.matches(".island")
-          ? button
-          : document.querySelector(".ws-preview");
-      if (region && motion31.matches)
-        region.animate(
-          [
-            { opacity: 0.35, scale: ".97" },
-            { opacity: 1, scale: "1" },
-          ],
-          { duration: 380, easing: "ease-out" },
-        );
+
+const controls = document.querySelectorAll(".switcher button");
+const shots = document.querySelectorAll(".shots button");
+function appear(node) {
+  if (motion31.matches)
+    node.animate(
+      [
+        { opacity: 0.2, transform: "translateY(9px) scale(.985)" },
+        { opacity: 1, transform: "none" },
+      ],
+      { duration: 380, easing: "ease-out" },
+    );
+}
+controls.forEach(
+  (b, i) =>
+    (b.onclick = () => {
+      controls.forEach((k) => k.setAttribute("aria-pressed", String(k === b)));
+      shots.forEach((shot, n) => (shot.hidden = n !== i));
+      appear(shots[i]);
     }),
+);
+document
+  .querySelectorAll(".ws-options button")
+  .forEach((b) =>
+    b.addEventListener("click", () =>
+      appear(document.querySelector(".ws-preview")),
+    ),
   );
+const zoom = el("zoom31");
+document.querySelectorAll(".real").forEach(
+  (b) =>
+    (b.onclick = () => {
+      const img = b.querySelector("img"),
+        target = zoom.querySelector("img");
+      target.src = img.src;
+      target.alt = img.alt;
+      zoom.showModal();
+      appear(target);
+    }),
+);
+zoom.onclick = () => zoom.close();
