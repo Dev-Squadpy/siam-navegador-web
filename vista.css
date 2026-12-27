@@ -654,3 +654,8 @@ html {
     padding: 10px 12px;
   }
 }
+
+html[data-theme="light"] .switcher button[aria-pressed="true"] {
+  color: white;
+  background: #193b30;
+}
