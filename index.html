@@ -1236,7 +1236,7 @@
             ></a
           >
           <div class="navlinks">
-            <a href="#studio">Widgets</a> <a href="#android">Android</a
+            <a href="#studio">Widgets</a> <a href="#movil">Android</a
             ><a href="#comunidad">Código abierto</a
             ><a
               href="https://github.com/Dev-Squadpy/siam-navegador-official/releases"
@@ -1283,7 +1283,7 @@
             </p>
             <div class="start">
               <a href="#descargas">Descargar Siam <span>↓</span></a
-              ><a href="#android">Ver en móvil <span>↘</span></a>
+              ><a href="#movil">Ver en móvil <span>↘</span></a>
             </div>
           </div>
           <div class="devices">
@@ -1325,7 +1325,7 @@
           </div>
         </div>
       </section>
-      <section id="android" class="wrap mobile-tour">
+      <section id="movil" class="wrap mobile-tour">
         <div class="phone-stage">
           <button
             class="real phone-view"
@@ -1791,6 +1791,8 @@
       const toggle = document.getElementById("theme");
       function applyTheme(t) {
         root.dataset.theme = t;
+        document.querySelector('meta[name="theme-color"]').content =
+          t === "light" ? "#faf9f5" : "#101218";
         toggle.textContent = t === "dark" ? "☼" : "☾";
         toggle.setAttribute(
           "aria-label",

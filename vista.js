@@ -129,17 +129,21 @@ tourButtons.forEach((button, index) => {
   };
 });
 const stage = document.querySelector(".phone-stage");
-stage.ontouchstart = (e) => (swipeStart = e.touches[0].clientX);
+stage.ontouchstart = (e) => {
+  swipeStart = e.touches.length === 1 ? e.touches[0] : null;
+};
 stage.ontouchend = (e) => {
-  const dx = e.changedTouches[0].clientX - swipeStart;
-  if (Math.abs(dx) > 55)
-    tourButtons
-      .find((b) => b.getAttribute("aria-pressed") === "true")
-      .dispatchEvent(
-        new KeyboardEvent("keydown", {
-          key: dx > 0 ? "ArrowLeft" : "ArrowRight",
-        }),
-      );
+  if (!swipeStart) return;
+  const dx = e.changedTouches[0].clientX - swipeStart.clientX,
+    dy = e.changedTouches[0].clientY - swipeStart.clientY;
+  swipeStart = null;
+  if (Math.abs(dx) < 55 || Math.abs(dx) < Math.abs(dy)) return;
+  const i = tourButtons.findIndex(
+    (b) => b.getAttribute("aria-pressed") === "true",
+  );
+  tourButtons[
+    (i + (dx < 0 ? 1 : -1) + tourButtons.length) % tourButtons.length
+  ].click();
 };
 if ("IntersectionObserver" in window) {
   const reveal = new IntersectionObserver((entries) =>
