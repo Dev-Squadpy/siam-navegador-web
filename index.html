@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -1236,7 +1236,7 @@
             ></a
           >
           <div class="navlinks">
-            <a href="#studio">Widgets</a> <a href="#funciones">Explorar</a
+            <a href="#studio">Widgets</a> <a href="#android">Android</a
             ><a href="#comunidad">Código abierto</a
             ><a
               href="https://github.com/Dev-Squadpy/siam-navegador-official/releases"
@@ -1274,39 +1274,106 @@
     </header>
     <main id="main">
       <section id="inicio" class="vista">
-        <div class="horizon"></div>
         <div class="wrap panorama">
           <div class="story">
-            <a
-              class="edition"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.31.0"
-              ><i></i> Siam 0.31.0 &nbsp; ↗</a
-            >
-            <h1>La web,<br /><em>a tu manera.</em></h1>
+            <h1>Tu rincón<br />de <em>internet.</em></h1>
             <p>
-              Un navegador de código abierto para Windows y Android. Elige tus
-              widgets y llévalos contigo al cerrar la ventana.
+              Siam reúne tus pestañas, notas y temporizadores. Elige qué tener a
+              mano, incluso cuando cierres la ventana.
             </p>
             <div class="start">
               <a href="#descargas">Descargar Siam <span>↓</span></a
-              ><a href="#probar">Ver el navegador <span>↘</span></a>
+              ><a href="#android">Ver en móvil <span>↘</span></a>
             </div>
           </div>
-          <div class="first-shot">
+          <div class="devices">
+            <svg class="loop" viewBox="0 0 700 540" aria-hidden="true">
+              <ellipse
+                cx="350"
+                cy="270"
+                rx="389"
+                ry="171"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                transform="rotate(-32 350 270)"
+              />
+            </svg>
             <button
-              type="button"
-              class="real"
-              aria-label="Ampliar Inicio de Siam en Windows"
+              class="real desktop"
+              aria-label="Ampliar widgets de Siam en Windows"
             >
               <img
+                src="./assets/studio31.png"
+                alt="Widgets de Siam en Windows"
                 fetchpriority="high"
-                src="./assets/inicio31.png"
-                alt="Inicio de Siam en Windows"
-              /><span aria-hidden="true">⤢</span></button
-            ><small>Siam 0.31.0 · Windows</small>
+              />
+            </button>
+            <button
+              class="real handset"
+              aria-label="Ampliar el inicio en Android"
+            >
+              <img src="./assets/movil.png" alt="Buscador e isla en Android" />
+            </button>
+            <svg class="flare" viewBox="0 0 100 100" aria-hidden="true">
+              <path
+                d="M50 0V100M0 50H100M15 15L85 85M85 15L15 85"
+                stroke="currentColor"
+                stroke-width="13"
+              />
+            </svg>
           </div>
         </div>
-        <a class="down" href="#probar" aria-label="Explorar el navegador">↓</a>
+      </section>
+      <section id="android" class="wrap mobile-tour">
+        <div class="phone-stage">
+          <button
+            class="real phone-view"
+            aria-label="Ampliar captura de Android"
+          >
+            <img
+              src="./assets/focus.png"
+              alt="Concentración en el notch de Android"
+            /><span aria-hidden="true">⤢</span>
+          </button>
+        </div>
+        <div>
+          <h2>Cierras Siam.<br /><em>La isla se queda.</em></h2>
+          <p>
+            Activa la isla flotante y permite que Siam se muestre sobre otras
+            apps. Toca el notch para abrirlo. Puedes detener el servicio desde
+            la notificación.
+          </p>
+          <div
+            class="phone-options"
+            role="group"
+            aria-label="Capturas de Android"
+          >
+            <button aria-pressed="true" data-shot="focus">
+              <b>Concentración</b
+              ><small>Pausa o reanuda la cuenta atrás.</small></button
+            ><button aria-pressed="false" data-shot="notch">
+              <b>Notch compacto</b
+              ><small
+                >Mira la hora y la batería desde el escritorio.</small
+              ></button
+            ><button aria-pressed="false" data-shot="calc">
+              <b>Calculadora</b
+              ><small>Calcula y convierte unidades.</small></button
+            ><button aria-pressed="false" data-shot="pet">
+              <b>Molly</b><small>Toca a Molly para despertarla.</small></button
+            ><button aria-pressed="false" data-shot="aquarium">
+              <b>Acuario</b
+              ><small>Toca el agua para añadir un pez.</small></button
+            ><button aria-pressed="false" data-shot="movil">
+              <b>Inicio</b><small>Vuelve al buscador y a tus accesos.</small>
+            </button>
+          </div>
+          <small
+            >Capturas de Siam en un emulador de Android 15. Algunas acciones
+            abren el navegador o requieren otros servicios.</small
+          >
+        </div>
       </section>
       <section class="wrap section gallery" id="probar">
         <span class="eyebrow">Siam para Windows · Capturas reales</span>
@@ -1605,7 +1672,7 @@
       <section class="section wrap downloads" id="descargas">
         <span class="eyebrow">04 / Descargas</span>
         <h2>Empieza a explorar.</h2>
-        <p class="intro">Siam 0.31.0 · Descarga directa sin cuenta.</p>
+        <p class="intro">Descarga directa sin cuenta.</p>
         <div class="download-grid">
           <article class="download-card">
             <svg><use href="#windows" /></svg>
@@ -1717,9 +1784,9 @@
     </script>
     <script>
       const root = document.documentElement;
-      let theme = "dark";
+      let theme = "light";
       try {
-        theme = localStorage.getItem("siam-theme") || "dark";
+        theme = localStorage.getItem("siam-theme") || "light";
       } catch {}
       const toggle = document.getElementById("theme");
       function applyTheme(t) {

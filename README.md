@@ -2,7 +2,7 @@
 
 [Visitar la web](https://dev-squadpy.github.io/siam-navegador-web/) · [Repositorio del navegador](https://github.com/Dev-Squadpy/siam-navegador-official)
 
-Las seis capturas se tomaron en el portable de Siam 0.31.0 para Windows con un perfil de prueba. La portada y la galería permiten ampliarlas. La demo de la isla es independiente y utiliza datos de ejemplo en memoria. Las transiciones respetan el movimiento reducido.
+Las seis capturas de escritorio se tomaron en el portable de Siam 0.31.0 para Windows con un perfil de prueba. Las seis vistas móviles proceden de la [prueba instrumentada en Android 15](https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52307292099). Se capturó el inicio y después se cerró la actividad principal antes de abrir el notch. La galería admite gestos, flechas y ampliación. La demo de la isla es independiente y utiliza datos de ejemplo en memoria. Las transiciones respetan el movimiento reducido.
 
 ## Vista previa
 

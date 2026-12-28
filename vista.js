@@ -102,3 +102,56 @@ document.querySelectorAll(".real").forEach(
     }),
 );
 zoom.onclick = () => zoom.close();
+
+const tourButtons = [...document.querySelectorAll(".phone-options button")],
+  tourImage = document.querySelector(".phone-view img");
+let swipeStart;
+tourButtons.forEach((button, index) => {
+  button.onclick = () => {
+    tourButtons.forEach((b) =>
+      b.setAttribute("aria-pressed", String(b === button)),
+    );
+    tourImage.src = "./assets/" + button.dataset.shot + ".png";
+    tourImage.alt = button.querySelector("b").textContent + " en Android";
+    appear(tourImage);
+  };
+  button.onkeydown = (e) => {
+    if (["ArrowRight", "ArrowLeft"].includes(e.key)) {
+      e.preventDefault();
+      const next =
+        tourButtons[
+          (index + (e.key === "ArrowRight" ? 1 : -1) + tourButtons.length) %
+            tourButtons.length
+        ];
+      next.focus();
+      next.click();
+    }
+  };
+});
+const stage = document.querySelector(".phone-stage");
+stage.ontouchstart = (e) => (swipeStart = e.touches[0].clientX);
+stage.ontouchend = (e) => {
+  const dx = e.changedTouches[0].clientX - swipeStart;
+  if (Math.abs(dx) > 55)
+    tourButtons
+      .find((b) => b.getAttribute("aria-pressed") === "true")
+      .dispatchEvent(
+        new KeyboardEvent("keydown", {
+          key: dx > 0 ? "ArrowLeft" : "ArrowRight",
+        }),
+      );
+};
+if ("IntersectionObserver" in window) {
+  const reveal = new IntersectionObserver((entries) =>
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      appear(entry.target);
+      reveal.unobserve(entry.target);
+    }),
+  );
+  document
+    .querySelectorAll(
+      ".phone-stage,.gallery h2,.phone-options,.live31,.feature .real",
+    )
+    .forEach((n) => reveal.observe(n));
+}
