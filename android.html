@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Siam · Android 15</title
+  ><style>
+    body {
+      max-width: 980px;
+      margin: auto;
+      padding: 4vw;
+      font: 17px/1.55 system-ui;
+      color: #171326;
+      background: #faf9f5;
+    }
+    h1 {
+      font-size: clamp(40px, 6vw, 76px);
+      line-height: 1;
+      letter-spacing: -0.06em;
+    }
+    a,
+    td:first-of-type {
+      color: #6536ce;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 15px;
+    }
+    td,
+    th {
+      padding: 14px;
+      text-align: left;
+      border-bottom: 1px solid #dedbe9;
+      vertical-align: top;
+    }
+    td:first-of-type {
+      font-weight: 600;
+    }
+    input {
+      padding: 12px;
+      border-radius: 18px;
+      border: 1px solid #897aa2;
+      font: inherit;
+      width: min(360px, 85%);
+    }
+    @media (max-width: 650px) {
+      td,
+      th,
+      tr {
+        display: block;
+        border: 0;
+        padding: 3px;
+      }
+      tr {
+        padding: 12px 0;
+        border-bottom: 1px solid #dedbe9;
+      }
+    }
+    main > p {
+      max-width: 760px;
+    }
+    .back {
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .back:hover {
+      text-decoration: underline;
+    }
+    .stamp {
+      background: #e5dafa;
+      border-radius: 16px;
+      padding: 12px 18px;
+      width: fit-content;
+    }
+    h1 {
+      letter-spacing: -0.065em;
+      margin: 38px 0 20px;
+    }
+    thead {
+      background: #201b29;
+      color: white;
+    }
+    tbody tr:hover {
+      background: #f1ebfc;
+    }
+    input {
+      margin-top: 24px;
+    }
+    td:first-of-type {
+      white-space: nowrap;
+    }
+    @media (max-width: 650px) {
+      thead {
+        position: absolute;
+        clip-path: inset(100%);
+      }
+      tbody,
+      table {
+        display: block;
+      }
+      th {
+        font-size: 19px;
+      }
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #101218;
+        color: #faf9f5;
+      }
+      a,
+      td:first-of-type {
+        color: #cbbaff;
+      }
+      .stamp,
+      tbody tr:hover {
+        background: #30293d;
+      }
+      td,
+      th {
+        border-color: #393646;
+      }
+    }
+  </style>
+  <body>
+    <main>
+      <a class="back" href="./#movil">← Siam Browser</a>
+      <h1>65 widgets en Android</h1>
+      <p class="stamp">
+        65 casos aprobados ·
+        <a href="https://github.com/Dev-Squadpy/siam-navegador-official/pull/23"
+          >Compilación de prueba</a
+        >
+      </p>
+      <p>
+        Esta prueba corresponde a la rama de desarrollo. El APK estable que
+        aparece en Descargas es anterior a estas correcciones.
+      </p>
+      <p>
+        Emulador Android 15 · 360 × 720 dp ·
+        <a
+          href="https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52311745013"
+          >Ver ejecución</a
+        >
+      </p>
+      <p>
+        Se retiró la tarea y se comprobó que Android destruyó la actividad
+        principal. El servicio permaneció activo. Forzar la detención finaliza
+        la isla. La prueba usa un perfil vacío, permisos de superposición y una
+        firma temporal. No mide autonomía, calidad del sonido ni el
+        comportamiento de fabricantes específicos.
+      </p>
+      <p>
+        Los casos de IA usan un servidor de respuestas fijas. Los eventos
+        simulados ejercitan la recepción de datos. Las pruebas de archivos
+        entregan contenido generado a los controles, sin pasar por el selector
+        del sistema. Los accesos que reabren Siam se prueban aparte.
+      </p>
+      <input
+        type="search"
+        aria-label="Filtrar"
+        placeholder="Filtrar por nombre o prueba"
+      />
+      <p id="count" aria-live="polite">65 widgets</p>
+      <table aria-label="Resultados por widget">
+        <thead>
+          <tr>
+            <th>Widget</th>
+            <th>Entorno</th>
+            <th>Qué se comprobó</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Relojes del mundo</th>
+            <td>Local</td>
+            <td>Hora de Madrid, Tokio y Asunción comparada con Intl.</td>
+          </tr>
+          <tr>
+            <th>Cuenta regresiva</th>
+            <td>Local</td>
+            <td>
+              Fecha local y secuencia de los próximos siete días. Falta
+              comprobar la llegada a cero.
+            </td>
+          </tr>
+          <tr>
+            <th>Tiempo de proyecto</th>
+            <td>Local</td>
+            <td>Inicio y avance del cronómetro.</td>
+          </tr>
+          <tr>
+            <th>Pizarra</th>
+            <td>Local</td>
+            <td>El lienzo cambia al trazar. Se solicita el borrado.</td>
+          </tr>
+          <tr>
+            <th>Tarjetas de estudio</th>
+            <td>Local</td>
+            <td>Creación de una tarjeta y comprobación del reverso.</td>
+          </tr>
+          <tr>
+            <th>Calculadora y conversión</th>
+            <td>Local</td>
+            <td>24 + 6 × 2 da 36. 2500 m se convierten en 2,5 km.</td>
+          </tr>
+          <tr>
+            <th>Portapapeles</th>
+            <td>Local</td>
+            <td>
+              Copia de texto, cambio de contenido y pegado desde el portapapeles
+              de Android.
+            </td>
+          </tr>
+          <tr>
+            <th>Fragmentos de código</th>
+            <td>Local</td>
+            <td>Escritura y confirmación de copia en Android.</td>
+          </tr>
+          <tr>
+            <th>Formateador JSON</th>
+            <td>Local</td>
+            <td>Formateo y comprobación de sangría.</td>
+          </tr>
+          <tr>
+            <th>Color y contraste</th>
+            <td>Local</td>
+            <td>Contraste del color inicial frente a blanco y negro.</td>
+          </tr>
+          <tr>
+            <th>Generador QR</th>
+            <td>Local</td>
+            <td>
+              Generación de la matriz SVG después de escribir. Sin escaneo con
+              otra cámara.
+            </td>
+          </tr>
+          <tr>
+            <th>GitHub Trending</th>
+            <td>Navegación</td>
+            <td>
+              Lanzamiento de BrowserActivity interceptado antes de cargar el
+              sitio.
+            </td>
+          </tr>
+          <tr>
+            <th>Proyectos locales</th>
+            <td>Navegación</td>
+            <td>
+              Puerto inválido rechazado y válido aceptado. Intención de
+              navegación interceptada.
+            </td>
+          </tr>
+          <tr>
+            <th>Galería y GIF</th>
+            <td>Local</td>
+            <td>
+              Se decodifica un PNG en memoria. Falta probar el selector del
+              sistema y los GIF.
+            </td>
+          </tr>
+          <tr>
+            <th>Molly</th>
+            <td>Local</td>
+            <td>Reacción de Molly al tocarla.</td>
+          </tr>
+          <tr>
+            <th>Sonido ambiental</th>
+            <td>Local</td>
+            <td>Alternancia del generador de ruido. Sin escucha física.</td>
+          </tr>
+          <tr>
+            <th>Música de pestañas</th>
+            <td>Local</td>
+            <td>
+              Carga de WAV local y desplazamiento a 0,4 s. No prueba música de
+              pestañas cerradas.
+            </td>
+          </tr>
+          <tr>
+            <th>Batería</th>
+            <td>Local</td>
+            <td>
+              Porcentaje comparado con la batería del dispositivo virtual.
+            </td>
+          </tr>
+          <tr>
+            <th>Conexión</th>
+            <td>Local</td>
+            <td>Estado de red comparado con navigator.onLine.</td>
+          </tr>
+          <tr>
+            <th>Descargas</th>
+            <td>Sistema</td>
+            <td>
+              Paquete de la ventana activa tras solicitar las descargas del
+              sistema.
+            </td>
+          </tr>
+          <tr>
+            <th>Pestañas</th>
+            <td>Reabre Siam</td>
+            <td>Seleccionar la pestaña inicial vuelve a abrir Siam.</td>
+          </tr>
+          <tr>
+            <th>Acuario</th>
+            <td>Local</td>
+            <td>Se añade un tercer pez.</td>
+          </tr>
+          <tr>
+            <th>Memoria</th>
+            <td>Local</td>
+            <td>Primera carta descubierta.</td>
+          </tr>
+          <tr>
+            <th>Traductor</th>
+            <td>IA simulada</td>
+            <td>
+              Envío de consulta al servidor compatible con Ollama y recepción de
+              la respuesta de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Actividad en GitHub</th>
+            <td>Red</td>
+            <td>
+              Consulta pública de actividad. Una respuesta vacía válida es
+              admisible.
+            </td>
+          </tr>
+          <tr>
+            <th>Issues y PR</th>
+            <td>Red</td>
+            <td>Consulta pública de incidencias y solicitudes de cambio.</td>
+          </tr>
+          <tr>
+            <th>Terminal de Siam</th>
+            <td>Reabre Siam</td>
+            <td>Se abre el diálogo de terminal en Siam.</td>
+          </tr>
+          <tr>
+            <th>Noticias de tecnología</th>
+            <td>Red</td>
+            <td>
+              Petición a Hacker News. No se comprueba el contenido editorial.
+            </td>
+          </tr>
+          <tr>
+            <th>Probar GET</th>
+            <td>Red</td>
+            <td>GET al repositorio de ejemplo en GitHub.</td>
+          </tr>
+          <tr>
+            <th>Expresiones regulares</th>
+            <td>Local</td>
+            <td>Dos coincidencias devueltas por el worker.</td>
+          </tr>
+          <tr>
+            <th>Estado de servicios</th>
+            <td>Red</td>
+            <td>Estado HTTP de GitHub.</td>
+          </tr>
+          <tr>
+            <th>Agentes locales</th>
+            <td>Reabre Siam</td>
+            <td>
+              Abre el panel Molly en Siam. Ejecución autónoma fuera de esta
+              prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Visualizador de audio</th>
+            <td>Local</td>
+            <td>
+              Carga y desplazamiento de audio silencioso. Falta comprobar la
+              onda con sonido real.
+            </td>
+          </tr>
+          <tr>
+            <th>Letra en vivo</th>
+            <td>Local</td>
+            <td>
+              Audio y LRC sintéticos. El texto cambia al avanzar a 0,75 s. Sin
+              reconocimiento automático.
+            </td>
+          </tr>
+          <tr>
+            <th>Minirreproductor</th>
+            <td>Local</td>
+            <td>Decodificación de vídeo WebM generado en el emulador.</td>
+          </tr>
+          <tr>
+            <th>Jardín virtual</th>
+            <td>Local</td>
+            <td>Refleja una tarea completada.</td>
+          </tr>
+          <tr>
+            <th>CPU de Siam</th>
+            <td>Local</td>
+            <td>
+              Lectura numérica del proceso. Sin comparación con un perfilador.
+            </td>
+          </tr>
+          <tr>
+            <th>Aceleración gráfica</th>
+            <td>Local</td>
+            <td>Consulta de aceleración de la WebView.</td>
+          </tr>
+          <tr>
+            <th>Memoria de Siam</th>
+            <td>Local</td>
+            <td>Uso de memoria positivo en MB.</td>
+          </tr>
+          <tr>
+            <th>Memoria por pestaña</th>
+            <td>Local</td>
+            <td>
+              Valor compartido del proceso Android. Sin desglose individual.
+            </td>
+          </tr>
+          <tr>
+            <th>Escudo de privacidad</th>
+            <td>Evento simulado</td>
+            <td>
+              Siete bloqueos enviados al panel mediante un evento sintético.
+            </td>
+          </tr>
+          <tr>
+            <th>Tiempo por sitio</th>
+            <td>Evento simulado</td>
+            <td>Aparece el sitio del evento de visita simulado.</td>
+          </tr>
+          <tr>
+            <th>Accesos favoritos</th>
+            <td>Local</td>
+            <td>Guardado y visualización de un acceso HTTPS.</td>
+          </tr>
+          <tr>
+            <th>Espacios de trabajo</th>
+            <td>Reabre Siam</td>
+            <td>Apertura de Espacios en Siam.</td>
+          </tr>
+          <tr>
+            <th>Chat local</th>
+            <td>IA simulada</td>
+            <td>
+              Envío de consulta al servidor compatible con Ollama y recepción de
+              la respuesta de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Resumen de texto</th>
+            <td>IA simulada</td>
+            <td>
+              Envío de consulta al servidor compatible con Ollama y recepción de
+              la respuesta de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Consulta con IA</th>
+            <td>IA simulada</td>
+            <td>
+              Envío de consulta al servidor compatible con Ollama y recepción de
+              la respuesta de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Lectura en voz alta</th>
+            <td>Órdenes de voz</td>
+            <td>
+              Se verifica que llegan las órdenes de lectura y parada al
+              servicio. No se oyó la salida.
+            </td>
+          </tr>
+          <tr>
+            <th>Modelos de IA</th>
+            <td>IA simulada</td>
+            <td>El modelo de prueba aparece en el catálogo.</td>
+          </tr>
+          <tr>
+            <th>Uso de IA local</th>
+            <td>IA simulada</td>
+            <td>Suma de tokens devueltos por el servidor de prueba.</td>
+          </tr>
+          <tr>
+            <th>Avisos de IA</th>
+            <td>IA simulada</td>
+            <td>
+              Aviso de trabajo finalizado a partir de la respuesta simulada.
+            </td>
+          </tr>
+          <tr>
+            <th>Estado de Ollama</th>
+            <td>IA simulada</td>
+            <td>
+              El monitor obtiene la lista de modelos del servidor de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Creador con IA</th>
+            <td>IA simulada</td>
+            <td>La respuesta estructurada habilita añadir la selección.</td>
+          </tr>
+          <tr>
+            <th>Asistente Molly</th>
+            <td>IA simulada</td>
+            <td>
+              Envío de consulta al servidor compatible con Ollama y recepción de
+              la respuesta de prueba.
+            </td>
+          </tr>
+          <tr>
+            <th>Agenda</th>
+            <td>Local</td>
+            <td>Alta de un evento de 30 minutos y persistencia local.</td>
+          </tr>
+          <tr>
+            <th>Tareas</th>
+            <td>Local</td>
+            <td>Alta, guardado y marcado de tarea.</td>
+          </tr>
+          <tr>
+            <th>Notas</th>
+            <td>Local</td>
+            <td>Creación y persistencia de una nota.</td>
+          </tr>
+          <tr>
+            <th>Recientes</th>
+            <td>Evento simulado</td>
+            <td>
+              Un resultado de navegación sintético se incluye en el historial
+              habilitado.
+            </td>
+          </tr>
+          <tr>
+            <th>Herramientas</th>
+            <td>Reabre Siam</td>
+            <td>
+              Abre Descargar y convertir en Siam. No se procesa ningún archivo.
+            </td>
+          </tr>
+          <tr>
+            <th>Reloj</th>
+            <td>Local</td>
+            <td>Hora local comparada con la del dispositivo.</td>
+          </tr>
+          <tr>
+            <th>Progreso</th>
+            <td>Local</td>
+            <td>El porcentaje sube al 100 % tras completar la tarea.</td>
+          </tr>
+          <tr>
+            <th>Hábitos</th>
+            <td>Local</td>
+            <td>Alta, persistencia y marcado del hábito de hoy.</td>
+          </tr>
+          <tr>
+            <th>Concentración</th>
+            <td>Local</td>
+            <td>Arranque, contracción, reapertura y avance de la cuenta.</td>
+          </tr>
+          <tr>
+            <th>Clima</th>
+            <td>Red</td>
+            <td>
+              Búsqueda de Madrid, selección de España y lectura de temperatura
+              en °C.
+            </td>
+          </tr>
+          <tr>
+            <th>Aplicaciones</th>
+            <td>Reabre Siam</td>
+            <td>
+              Se abre el panel Servicios en Siam. No se inicia sesión en
+              proveedores.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </main>
+    <script>
+      document.querySelector("input").oninput = (e) => {
+        let n = 0;
+        for (const row of document.querySelectorAll("tbody tr")) {
+          row.hidden = !row.textContent
+            .toLowerCase()
+            .includes(e.target.value.toLowerCase());
+          row.style.display = row.hidden ? "none" : "";
+          if (!row.hidden) n++;
+        }
+        document.getElementById("count").textContent = n + " / 65";
+      };
+    </script>
+  </body>
+</html>
