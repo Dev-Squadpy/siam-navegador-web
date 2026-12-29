@@ -894,3 +894,17 @@ html[data-theme="light"] {
     font-size: 15px;
   }
 }
+
+.trio{display:grid;grid-template-columns: 2fr 3fr;align-items:center;gap:5%;padding-block:clamp(50px,9vw,135px)}
+.trio h2{font-size:clamp(54px,6.3vw,106px);line-height:.98;letter-spacing:-.068em;margin:22px 0}
+.trio h2 em{font-family:Georgia,serif;font-weight:400}
+.trio p{max-width:38ch;color:var(--muted);font-size:18px;line-height:1.55}
+.trio .trio-hint{font-size:14px}
+.trio-stack{position:relative;aspect-ratio:1.15;isolation:isolate}
+.trio-stack a{position:absolute;width:37%;top:5%;left:31.5%;transform:rotate(var(--turn,0deg)) translateY(var(--dip,0%));border-radius:11% / 5%;overflow:hidden;box-shadow:0 18px 42px #0f122e33;outline-offset:6px;transition:transform .55s cubic-bezier(.2,.85,.22,1.1)}
+.trio-stack a:first-child{left:5%;--turn:-10deg;--dip:4%}
+.trio-stack a:nth-child(2){left:58%;--turn:10deg;--dip:4%}
+.trio-stack img{display:block;width:100%;height:auto}
+.trio-stack a:is(:hover,:focus-visible){transform:translateY(-5%) scale(1.04);z-index:3}
+@media(max-width:760px){.trio{grid-template-columns:1fr;gap:24px}.trio h2 br{display:none}.trio p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.trio-stack a{transition:none}}

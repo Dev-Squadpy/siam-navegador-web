@@ -13,3 +13,5 @@ Abre index.html en Chrome o ejecuta `python -m http.server 8080` desde la raíz.
 [Windows x64 · ZIP](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-windows.zip) · [Android Beta · APK](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-android.apk) · [Código fuente](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/Siam-0.29.0-source.zip) · [SHA-256](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.29.0/SHA256SUMS.txt)
 
 Android Beta se instala por separado. El ZIP de Windows es portable y no tiene firma de editor. Comprueba las sumas SHA-256 de los archivos al cambiar de versión.
+
+La sección «Donde lo dejaste» incluye tres capturas de la interfaz de Siam 0.32 a 360 px en Chromium, con datos de prueba. Los enlaces de descarga apuntan a la beta 0.32.0.
