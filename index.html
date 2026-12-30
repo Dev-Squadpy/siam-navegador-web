@@ -1170,7 +1170,15 @@
     </style>
     <link rel="stylesheet" href="./vista.css" />
     <script defer src="./vista.js"></script>
-  </head>
+  <style>
+.share35 div{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.share35 a{padding:14px 22px;border:1px solid currentColor;border-radius:40px;font-weight:600}.share35 a:first-child,.share35 a:hover{background:#c9f7ab;color:#141916;border-color:transparent}
+.dock-tour{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(24px,6vw,96px);align-items:center;padding-block:clamp(40px,7vw,112px)}
+.dock-tour img{justify-self:center;width:min(100%,360px);height:auto;border-radius:32px;box-shadow:0 30px 70px #12122530}
+.dock-tour p{max-width:48ch;line-height:1.55}
+@media(max-width:700px){.dock-tour{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.dock-tour img{animation:rise35 linear both;animation-timeline:view();animation-range:entry 0% cover 40%}}}
+@keyframes rise35{from{opacity:.35;transform:translateY(44px) rotate(3deg)}to{opacity:1;transform:none}}
+</style></head>
   <body>
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -1375,7 +1383,7 @@
             <a
               style="color: var(--iris); text-decoration: underline"
               href="./android.html"
-              >Ver las pruebas de los 65 widgets</a
+              >Ver las pruebas de los 77 widgets</a
             ></small
           >
         </div>
@@ -1457,7 +1465,13 @@
         ><span>◎ <b>Hecho en Paraguay</b></span
         ><span>↗ <b>Windows y Android</b></span>
       </div>
-      <section class="section wrap" id="funciones">
+      <section class="wrap dock-tour">
+<div><span class="eyebrow">Dock</span>
+<h2>Lo que usas,<br><em>a un toque.</em></h2>
+<p class="intro">Abre la isla y toca la chincheta para anclar hasta seis widgets. Calcula una superficie, inicia una sesión de enfoque o convierte un archivo sin buscar otra pestaña.</p>
+<p>Al iniciar puedes elegir Lectura, Viaje o Trabajo. En Creator puedes ajustar el diseño y proponerlo a la comunidad.</p>
+</div><img src="./assets/dock35.png" alt="Dock de Siam con Enfoque, Calcular, Molly y la calculadora de superficie" loading="lazy" width="360" height="540"></section>
+<section class="section wrap" id="funciones">
         <span class="eyebrow">01 / Explora Siam</span>
         <h2>Lo esencial.<br />A tu estilo.</h2>
         <p class="intro">
@@ -1528,8 +1542,8 @@
         <span class="eyebrow">02 / Widget Studio</span>
         <h2>Tu espacio, a tu ritmo.</h2>
         <p class="intro">
-          Elige entre 65 widgets para tu inicio y tu isla. Empieza con una de
-          las seis colecciones y ajusta el tamaño y el orden en Personalizar →
+          Elige entre 77 widgets para tu inicio y tu isla. Empieza con una de
+          las nueve colecciones y ajusta el tamaño y el orden en Personalizar →
           Widgets.
         </p>
         <div
@@ -1547,7 +1561,14 @@
           Windows.</small
         >
       </section>
-      <section class="wrap section live31">
+      <section class="wrap section share35">
+<span class="eyebrow">Comunidad</span>
+<h2>¿Qué crearías tú?</h2>
+<p class="intro">Comparte una colección de widgets desde Studio → Creator. Para proponer una extensión, enlaza el código y explica qué permisos necesita. Revisamos las propuestas antes de incluirlas en el catálogo.</p>
+<div><a href="https://github.com/Dev-Squadpy/siam-navegador-official/tree/main/community">Diseñar un tablero ↗</a>
+<a href="https://github.com/Dev-Squadpy/siam-navegador-official/tree/main/core/store">Ver extensiones ↗</a>
+<a href="https://github.com/Dev-Squadpy/siam-navegador-official/issues/new?title=Extensi%C3%B3n%20%C2%B7%20&amp;body=Nombre%3A%20%0AC%C3%B3digo%20fuente%3A%20%0ALicencia%3A%20%0APermisos%3A%20%0AC%C3%B3mo%20probarla%3A%20">Proponer extensión ↗</a></div></section>
+<section class="wrap section live31">
         <div>
           <span class="eyebrow">Demo interactiva</span>
           <h2>Prueba la isla.</h2>
@@ -1620,7 +1641,7 @@
           </p>
           <a
             class="btn secondary"
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/blob/v0.34.0/docs/RELEASE-0.34.md"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/blob/v0.35.0/docs/RELEASE-0.35.md"
             >Cómo funciona ↗</a
           >
         </div>
@@ -1687,10 +1708,10 @@
 <section class="section wrap downloads" id="descargas">
         <span class="eyebrow">04 / Descargas</span>
         <h2>Empieza a explorar.</h2>
-        <p class="intro">Descarga directa sin cuenta. <a href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.34.0">Novedades de la beta 0.34</a></p>
+        <p class="intro">Descarga directa sin cuenta. <a href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/tag/v0.35.0">Novedades de la beta 0.35</a></p>
         <details class="memory-test">
           <summary>¿Cuánta memoria usa al arrancar?</summary>
-          <p>En este equipo Windows, Siam 0.34 usó 209 MiB de memoria privada de media al abrir Inicio. Con la beta 0.33 medimos 334,5 MiB.</p>
+          <p>En Windows medimos 208,7 MiB de memoria privada al iniciar Siam 0.35 y 214,3 MiB en la beta 0.34 en el mismo equipo.</p>
           <p>Hicimos dos arranques por versión con perfiles temporales. A los seis segundos sumamos la memoria privada de cuatro procesos, sin páginas externas abiertas. El consumo cambia según el equipo, las extensiones y las pestañas.</p>
         </details>
         <div class="download-grid">
@@ -1700,7 +1721,7 @@
             <p>Extrae el ZIP x64 y abre Siam.exe. Las reglas de bloqueo ya vienen preparadas.</p>
             <a
               class="btn primary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.34.0/Siam-0.34.0-windows.zip"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-windows.zip"
               >Descargar ZIP ↓</a
             >
           </article>
@@ -1710,17 +1731,17 @@
             <p>Android 10 o superior. Calendario y conversiones con Rust y WebAssembly.</p>
             <a
               class="btn secondary"
-              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.34.0/Siam-0.34.0-android.apk"
+              href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-android.apk"
               >Descargar APK ↓</a
             >
           </article>
         </div>
         <div class="mirrors">
           <a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.34.0/Siam-0.34.0-source.zip"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-source.zip"
             >Código fuente ↓</a
           ><a
-            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.34.0/SHA256SUMS.txt"
+            href="https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/SHA256SUMS.txt"
             >Sumas SHA-256</a
           ><a
             href="https://github.com/Dev-Squadpy/siam-navegador-official/releases"

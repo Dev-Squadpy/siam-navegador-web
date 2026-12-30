@@ -124,20 +124,22 @@
   <body>
     <main>
       <a class="back" href="./#movil">← Siam Browser</a>
-      <h1>65 widgets en Android</h1>
+      <h1>77 widgets en Android</h1>
+<p>En la prueba final de esta beta el proceso principal usó 68,6 MiB de memoria proporcional (PSS) en Inicio, 58,8 MiB con la isla contraída al cerrar y 63,2 MiB al expandirla. Los procesos separados de WebView quedan fuera de la medición.</p>
+<p>En <a href="https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52774924290">el primer intento</a> GitHub devolvió HTTP 403 en cuatro comprobaciones de red. Los servicios externos dependen de la conexión y de sus límites de uso.</p>
       <p class="stamp">
-        65 casos aprobados ·
-        <a href="https://github.com/Dev-Squadpy/siam-navegador-official/pull/28"
+        77 casos aprobados · emulador ·
+        <a href="https://github.com/Dev-Squadpy/siam-navegador-official/pull/29"
           >Cambios de la beta</a
         >
       </p>
       <p>
-        La prueba se ejecutó sobre el código de Siam 0.34.0 en GitHub Actions. El emulador usa una firma temporal para instrumentación. El APK de Descargas conserva la firma beta.
+        La prueba se ejecutó sobre el código de Siam 0.35.0 en GitHub Actions. El emulador usa una firma temporal para instrumentación. El APK de Descargas conserva la firma beta.
       </p>
       <p>
         Emulador Android 15 · 360 × 720 dp ·
         <a
-          href="https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52561717808"
+          href="https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52774924290"
           >Ver ejecución</a
         >
       </p>
@@ -159,7 +161,7 @@
         aria-label="Filtrar"
         placeholder="Filtrar por nombre o prueba"
       />
-      <p id="count" aria-live="polite">65 widgets</p>
+      <p id="count" aria-live="polite">77 widgets</p>
       <table aria-label="Resultados por widget">
         <thead>
           <tr>
@@ -573,7 +575,18 @@
               proveedores.
             </td>
           </tr>
-        </tbody>
+        <tr><th>Descuento</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Con impuestos</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Dividir cuenta</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Superficie</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Meta de ahorro</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Sesión de lectura</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Ruta</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Energía</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Tiempo de descarga</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Honorarios</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Densidad</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr>
+<tr><th>Ritmo de escritura</th><td>Rust local</td><td>Se introdujeron dos valores y se verificó que el resultado cambiara al modificar el primero.</td></tr></tbody>
       </table>
     </main>
     <script>
@@ -586,7 +599,7 @@
           row.style.display = row.hidden ? "none" : "";
           if (!row.hidden) n++;
         }
-        document.getElementById("count").textContent = n + " / 65";
+        document.getElementById("count").textContent = n + " / 77";
       };
     </script>
   </body>
