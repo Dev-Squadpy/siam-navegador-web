@@ -2,7 +2,7 @@
 
 [Visitar la web](https://dev-squadpy.github.io/siam-navegador-web/) · [Repositorio del navegador](https://github.com/Dev-Squadpy/siam-navegador-official)
 
-Las seis capturas de escritorio se tomaron en el portable de Siam 0.31.0 para Windows con un perfil de prueba. Las seis vistas móviles proceden de la [prueba instrumentada en Android 15](https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/52774924290). Se capturó el inicio y después se cerró la actividad principal antes de abrir el notch. La galería admite gestos, flechas y ampliación. La demo de la isla es independiente y utiliza datos de ejemplo en memoria. Las transiciones respetan el movimiento reducido.
+La sección de widgets muestra la beta 0.35.1 ejecutándose en Windows con tareas de ejemplo. Las seis capturas de la galería de escritorio se tomaron en el portable de Siam 0.31.0 para Windows con un perfil de prueba. La galería móvil procede de la [prueba instrumentada en Android 15](https://github.com/Dev-Squadpy/siam-navegador-official/actions/runs/53190897595). Se capturó el inicio y después se cerró la actividad principal antes de abrir el notch. La galería admite gestos, flechas y ampliación. La demo de la isla es independiente y utiliza datos de ejemplo en memoria. Las transiciones respetan el movimiento reducido.
 
 ## Vista previa
 
@@ -10,11 +10,11 @@ Abre index.html en Chrome o ejecuta `python -m http.server 8080` desde la raíz.
 
 ## Descargas
 
-[Windows x64 · ZIP](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-windows.zip) · [Android Beta · APK](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-android.apk) · [Código fuente](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/Siam-0.35.0-source.zip) · [SHA-256](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.0/SHA256SUMS.txt)
+[Windows x64 · ZIP](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.1/Siam-0.35.1-windows.zip) · [Android Beta · APK](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.1/Siam-0.35.1-android.apk) · [Código fuente](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.1/Siam-0.35.1-source.zip) · [SHA-256](https://github.com/Dev-Squadpy/siam-navegador-official/releases/download/v0.35.1/SHA256SUMS.txt)
 
 Android Beta se instala por separado. El ZIP de Windows es portable y lleva una firma de prueba autofirmada. Comprueba las sumas SHA-256 de los archivos al cambiar de versión.
 
-La sección «Donde lo dejaste» incluye tres capturas de la interfaz de Siam 0.32 a 360 px en Chromium, con datos de prueba. Los enlaces de descarga apuntan a la beta 0.35.0.
+La sección «Donde lo dejaste» incluye tres capturas de la interfaz de Siam 0.32 a 360 px en Chromium, con datos de prueba. Los enlaces de descarga apuntan a la beta 0.35.1.
 
 En dos arranques de Windows por versión, con perfiles temporales y cuatro procesos, la memoria privada total a los seis segundos fue de 352 y 348 MiB en 0.32.0 y de 338 y 333 MiB en 0.34.0. Son mediciones locales de inicio, sin páginas externas abiertas.
 

@@ -921,3 +921,7 @@ html[data-theme="light"] {
   padding-block: .6rem;
 }
 .memory-test p { margin: .5rem 0 1rem; }
+
+.home-example.real{display:block;width:100%;background:transparent;padding:0;margin:30px 0;border:none;cursor:zoom-in;border-radius:22px;overflow:hidden}
+.home-example.real img{display:block;width:100%;height:auto;transition:transform .38s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.home-example.real:hover img{transform:scale(1.01)}}
